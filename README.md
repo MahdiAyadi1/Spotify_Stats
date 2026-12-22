@@ -2,7 +2,7 @@
 
 Upload your Spotify Extended streaming history export and explore your listening habits through a dashboard built around the data itself.
 
-> **Status:** completed for the current scope and deployed. The project is built around a Python Azure Function API and a React + TypeScript front end, deployed to GitHub Pages and Azure Functions.
+> **Status:** the front end is published on GitHub Pages, but the Azure Functions backend is currently stopped to avoid hosting costs, so uploads on the live page will not work. To try the app, run it locally (see [Development](#development)).
 
 ## What it does
 
@@ -53,7 +53,7 @@ Browser (React + TypeScript)          GitHub Pages / Azure Functions
 - TypeScript
 - Python 3.11
 - Azure Functions
-- Azure Static Web Apps
+- GitHub Pages
 - Dev container setup for development
 
 ## Development
@@ -76,6 +76,8 @@ npm run typecheck
 npm test
 ```
 
+**Tests:** 92 pytest tests in `api/tests` and 10 front-end tests (Vitest) in `web/src/tests`.
+
 ## Status
 
 - [x] Upload ZIP and validate export structure
@@ -84,7 +86,7 @@ npm test
 - [x] Sidebar pages for each section and pagination for long lists
 - [x] Most skipped, yearly, discovery, session and habits views
 - [x] Deployment to GitHub Pages for the front end and Azure Functions for the API
-- [x] Live deployment validation for the current application scope
+- [x] Deployment validated end to end (the backend is now stopped, see the status note above)
 
 ## Project notes
 
