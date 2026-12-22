@@ -18,7 +18,7 @@ The project remains a portfolio piece, so code quality, a clear architecture and
 .devcontainer/           dev container (Python 3.11, Node LTS, Azure Functions Core Tools)
 api/                     Python Azure Function (the managed API)
   function_app.py        entry point; the only module that imports azure.functions.
-                         Routes: POST /api/stats, and the TEMPORARY POST /api/upload-check
+                         Route: POST /api/stats
   spotify_stats/         statistics logic, no Azure imports
     constants.py         MIN_PLAY_MS, history file pattern, unzipped size limits
     history.py           reads track entries from the export ZIP

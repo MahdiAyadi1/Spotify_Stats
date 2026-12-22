@@ -35,12 +35,6 @@ def test_stats_returns_a_json_error_for_an_invalid_upload():
     assert "error" in json.loads(response.get_body())
 
 
-def test_upload_check_reports_the_number_of_bytes_received():
-    response = call("upload_check", b"12345")
-
-    assert json.loads(response.get_body()) == {"received_zip_bytes": 5}
-
-
 def test_stats_passes_the_query_parameters_to_the_service():
     export_zip = make_export_zip({"Streaming_History_Audio_2022.json": [track_play()]})
 

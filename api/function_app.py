@@ -23,12 +23,3 @@ def stats(req: func.HttpRequest) -> func.HttpResponse:
         status_code=result.status,
     )
 
-
-@app.route(route="upload_check", methods=["POST"])
-def upload_check(req: func.HttpRequest) -> func.HttpResponse:
-    """Temporary helper for checking upload size on Azure."""
-    export_zip = req.get_body()
-    return func.HttpResponse(
-        json.dumps({"received_zip_bytes": len(export_zip)}),
-        mimetype="application/json",
-    )
